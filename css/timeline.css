@@ -311,6 +311,37 @@ main {
     background-color: var(--all-light);
 }
 
+/* =========================================
+   路線選択
+========================================= */
+
+#careerFilter {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.careerFilterBtn {
+    padding: 7px 15px;
+    cursor: pointer;
+    border: 1px solid var(--all-strong);
+    border-radius: 6px;
+    background-color: white;
+}
+
+.careerFilterBtn.active {
+    background-color: var(--all-strong);
+    font-weight: 600;
+    color: white;
+    transform: scale(.98);
+}
+
+.careerFilterBtn:hover {
+    background-color: var(--all-light);
+    color: black;
+    font-weight: 400;
+}
+
 
 /* =========================================
    トップマーク

@@ -10943,7 +10943,7 @@ const members = [
     "official_url": "https://kageki.hankyu.co.jp/star/yumena_rune.html",
     "gen": 96,
     "join": "2010-04-01",
-    "leave": null,
+    "leave": "2027-03-28",
     "nickname": "るね",
     "id": "yumena_rune",
     "type": "otoko",
@@ -10951,7 +10951,7 @@ const members = [
       {
         "trp": "moon",
         "from": "2010-04-01",
-        "to": null
+        "to": "2027-03-28"
       }
     ],
     "furigana": "ゆめな るね",
@@ -14108,6 +14108,11 @@ const members = [
       {
         "trp": "flower",
         "from": "2015-02-17",
+        "to": "2027-02-07"
+      },
+      {
+        "trp": "moon",
+        "from": "2027-02-08",
         "to": null
       }
     ],
@@ -14174,6 +14179,13 @@ const members = [
       {
         "trp": "moon",
         "from": "2015-02-17",
+        "to": null
+      }
+    ],
+    "position": [
+      {
+        "role": "tophero",
+        "from": "2027-03-29",
         "to": null
       }
     ],
@@ -14506,7 +14518,12 @@ const members = [
       {
         "trp": "moon",
         "from": "2015-04-01",
-        "to": null
+        "to": "2027-03-28"
+      },
+      {
+        "trp": "flower",
+        "from": "2015-04-01",
+        "to": "2027-03-29"
       }
     ],
     "furigana": "れいか はる",
@@ -15775,7 +15792,7 @@ const members = [
     "official_url": "https://kageki.hankyu.co.jp/star/hiragi_ayato.html",
     "gen": 102,
     "join": "2016-04-01",
-    "leave": null,
+    "leave": "2027-03-28",
     "nickname": "みよっしー、らぎー",
     "id": "hiragi_ayato",
     "type": "otoko",
@@ -15783,7 +15800,7 @@ const members = [
       {
         "trp": "moon",
         "from": "2016-04-01",
-        "to": null
+        "to": "2027-03-28"
       }
     ],
     "furigana": "ひいらぎ あやと",
@@ -16798,6 +16815,18 @@ const members = [
       {
         "trp": "star",
         "from": "2017-04-01",
+        "to": "2027-03-28"
+      },
+      {
+        "trp": "moon",
+        "from": "2027-03-29",
+        "to": null
+      }
+    ],
+    "position": [
+      {
+        "role": "topheroine",
+        "from": "2027-03-29",
         "to": null
       }
     ],
@@ -19034,7 +19063,7 @@ const members = [
     "official_url": "https://kageki.hankyu.co.jp/star/ranka_miri.html",
     "gen": 106,
     "join": "2020-04-01",
-    "leave": null,
+    "leave": "2027-03-28",
     "nickname": "みり、みりりん、あみか",
     "id": "ranka_miri",
     "type": "musume",
@@ -19042,7 +19071,7 @@ const members = [
       {
         "trp": "moon",
         "from": "2020-04-01",
-        "to": null
+        "to": "2027-03-28"
       }
     ],
     "furigana": "らんか みり",

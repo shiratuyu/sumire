@@ -49,6 +49,50 @@ const revues = [
     "kaidan": []
   },
   {
+    "id": "moon_20270520_01",
+    "name": "エールの残照",
+    "trp": "moon",
+    "date": "2027-05-20",
+    "theater": "全国ツアー",
+    "hero": "風間 柚乃",
+    "heroine": "瑠璃 花夏",
+    "new_hero": "",
+    "new_heroine": "",
+    "title_parts": [
+      {
+        "pre": "クラシカル・ロマンス",
+        "main": "『エールの残照』",
+        "post": "",
+        "directors": [
+          "鈴木 圭"
+        ],
+        "work_type": "play",
+        "work_id": "エールの残照"
+      },
+      {
+        "pre": "レヴュー ロマン",
+        "main": "『Belle Époque（ベル エポック）』",
+        "post": "",
+        "directors": [
+          "稲葉 太地"
+        ],
+        "work_type": "show",
+        "work_id": "BelleÉpoque"
+      }
+    ],
+    "official_url": "https://kageki.hankyu.co.jp/revue/2027/eire/index.html",
+    "schedule": [
+      {
+        "theater": "全国ツアー",
+        "from": "2027-05-20",
+        "to": "2027-06-13"
+      }
+    ],
+    "main_cast": [],
+    "cast": [],
+    "kaidan": []
+  },
+  {
     "id": "star_20270508_01",
     "name": "あぶない刑事",
     "trp": "star",
@@ -133,7 +177,38 @@ const revues = [
       }
     ],
     "main_cast": [],
-    "cast": [],
+    "cast": [
+      "美風 舞良",
+      "峰果 とわ",
+      "極美 慎",
+      "太凰 旬",
+      "三空 凜花",
+      "朝葉 ことの",
+      "涼葉 まれ",
+      "詩希 すみれ",
+      "海叶 あさひ",
+      "美空 真瑠",
+      "夏希 真斗",
+      "初音 夢",
+      "鏡 星珠",
+      "遼 美来",
+      "真澄 ゆかり",
+      "瀬七波 いろ",
+      "常和 紅葉",
+      "花海 凛",
+      "滝 みらい",
+      "光稀 れん",
+      "風白 ルイ",
+      "花綺 ちさと",
+      "彩葉 ゆめ",
+      "優花 りら",
+      "凛 航瑠",
+      "伊吹 すがた",
+      "陽咲 かりん",
+      "羽月 涼風",
+      "悠真 倫",
+      "輝咲 玲央"
+    ],
     "kaidan": []
   },
   {
@@ -143,7 +218,7 @@ const revues = [
     "date": "2027-04-11",
     "theater": "Kanadevia Hall, 梅田芸術劇場メインホール",
     "hero": "永久輝 せあ",
-    "heroine": "",
+    "heroine": "星空 美咲",
     "new_hero": "",
     "new_heroine": "",
     "title_parts": [
@@ -172,7 +247,38 @@ const revues = [
       }
     ],
     "main_cast": [],
-    "cast": [],
+    "cast": [
+      "紫門 ゆりや",
+      "永久輝 せあ",
+      "紅羽 真希",
+      "凛乃 しづか",
+      "高峰 潤",
+      "咲乃 深音",
+      "龍季 澪",
+      "侑輝 大弥",
+      "南音 あきら",
+      "希波 らいと",
+      "琴美 くらら",
+      "天城 れいん",
+      "美羽 愛",
+      "星空 美咲",
+      "稀奈 ゆい",
+      "湖華 詩",
+      "宇咲 瞬",
+      "月翔 きら",
+      "美遥 あゆ",
+      "希蘭 るね",
+      "七彩 はづき",
+      "纏 涼",
+      "美翠 せいら",
+      "輝涼 じゅん",
+      "翠笙 芹南",
+      "風美 はる帆",
+      "海月 優",
+      "七香 美海",
+      "綺陽 なぎ",
+      "遥花 なな"
+    ],
     "kaidan": []
   },
   {
@@ -551,22 +657,24 @@ const revues = [
   },
   {
     "id": "snow_20261224_01",
-    "name": "Monte-Cristo－le spectacle musical－",
+    "name": "Monte-Cristo",
     "trp": "snow",
     "date": "2026-12-24",
     "theater": "梅田芸術劇場メインホール, 東京国際フォーラム ホールC",
     "hero": "朝美 絢",
     "heroine": "音彩 唯",
+    "new_hero": "",
+    "new_heroine": "",
     "title_parts": [
       {
         "pre": "",
-        "main": "『Monte-Cristo（モンテ・クリスト） -le spectacle musical-』",
+        "main": "『Monte-Cristo（モンテ・クリスト） －le spectacle musical－』",
         "post": "",
         "directors": [
           "田渕 大輔"
         ],
         "work_type": "play",
-        "work_id": "MonteCristo"
+        "work_id": "Monte-Cristo"
       }
     ],
     "official_url": "https://kageki.hankyu.co.jp/revue/2026/montecristo/index.html",
@@ -582,39 +690,125 @@ const revues = [
         "to": "2027-01-20"
       }
     ],
-    "main_cast": [],
+    "main_cast": [
+      {
+        "role": "エドモン・ダンテス／モンテ・クリスト伯爵",
+        "members": [
+          "朝美 絢"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "メルセデス・エレーラ",
+        "members": [
+          "音彩 唯"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "ジャコポ",
+        "members": [
+          "真那 春人"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "モレル",
+        "members": [
+          "桜路 薫"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "ファリア神父",
+        "members": [
+          "天月 翼"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "カミーユ",
+        "members": [
+          "妃華 ゆきの"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "ヴィルフォール",
+        "members": [
+          "諏訪 さき"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "フェルナン",
+        "members": [
+          "縣 千"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "エデ",
+        "members": [
+          "咲城 けい"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "カヴァルカンティ",
+        "members": [
+          "蒼波 黎也"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "ダングラール",
+        "members": [
+          "華世 京"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "エルミーヌ",
+        "members": [
+          "華純 沙那"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "ユージェニー",
+        "members": [
+          "白綺 華"
+        ],
+        "new_members": []
+      },
+      {
+        "role": "アルベール",
+        "members": [
+          "律希 奏"
+        ],
+        "new_members": []
+      }
+    ],
     "cast": [
-      "真那 春人",
-      "朝美 絢",
-      "桜路 薫",
-      "天月 翼",
-      "妃華 ゆきの",
-      "諏訪 さき",
-      "縣 千",
       "麻斗 海伶",
-      "咲城 けい",
       "稀羽 りんと",
       "壮海 はるま",
-      "蒼波 黎也",
       "愛陽 みち",
       "風雅 奏",
       "和奏 樹",
-      "音彩 唯",
       "琴峰 紗あら",
       "希翠 那音",
-      "華世 京",
-      "華純 沙那",
-      "白綺 華",
       "妃奈 環",
       "水月 胡蝶",
       "清羽 美伶",
       "榊 歩",
-      "律希 奏",
       "祈菜 さあや",
       "桜菜 みのり",
       "星名 りおん",
       "星 美音"
-    ]
+    ],
+    "kaidan": []
   },
   {
     "id": "moon_20261212_01",
@@ -763,7 +957,7 @@ const revues = [
     "date": "2026-11-06",
     "theater": "梅田芸術劇場シアター・ドラマシティ, KAAT神奈川芸術劇場",
     "hero": "鷹翔 千空",
-    "heroine": "風羽 咲季",
+    "heroine": "風羽 咲季, 花恋 こまち",
     "new_hero": "",
     "new_heroine": "",
     "title_parts": [

@@ -1,6 +1,7 @@
 const BASE_DATE = new Date("2000-01-01");
-const END_DATE = new Date();
-
+const TODAY = new Date();
+const END_DATE = new Date(TODAY);
+END_DATE.setMonth(END_DATE.getMonth() + 6);
 
 // ---------------------------------
 // 日付 → slider値
@@ -104,7 +105,7 @@ slider.max =
 
 
 slider.value =
-    dateToSliderValue(END_DATE);
+    dateToSliderValue(TODAY);
 
 
 const label =
@@ -123,6 +124,7 @@ slider.addEventListener(
 
 let select = "all";
 let typeSelect = "all";
+let careerOnly = false;
 
 
 document.querySelectorAll(".trpBtn")
@@ -178,6 +180,23 @@ document.querySelectorAll(".typeBtn")
 
         }
     );
+
+});
+
+
+const careerFilterBtn =
+    document.getElementById("careerFilterBtn");
+
+careerFilterBtn.addEventListener("click", () => {
+
+    careerOnly = !careerOnly;
+
+    careerFilterBtn.classList.toggle(
+        "active",
+        careerOnly
+    );
+
+    update();
 
 });
 
@@ -625,6 +644,25 @@ function getCurrentMembers(target){
                 member =>
                     member.type === typeSelect
             );
+
+    }
+
+    
+    // ---------------------------------
+    // 路線のみ表示
+    // ---------------------------------
+
+    if(careerOnly){
+
+        result =
+            result.filter(member => {
+
+                const count =
+                    getCareerCount(member, target);
+
+                return formatCareer(count) !== "";
+
+            });
 
     }
 
