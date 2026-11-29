@@ -315,6 +315,10 @@ main {
    路線選択
 ========================================= */
 
+/* =========================================
+   路線選択
+========================================= */
+
 #careerFilter {
     display: flex;
     flex-direction: column;
@@ -333,15 +337,15 @@ main {
     background-color: var(--all-strong);
     font-weight: 600;
     color: white;
+}
+
+.careerFilterBtn:active {
     transform: scale(.98);
 }
 
-.careerFilterBtn:hover {
+.careerFilterBtn:not(.active):hover {
     background-color: var(--all-light);
-    color: black;
-    font-weight: 400;
 }
-
 
 /* =========================================
    トップマーク
