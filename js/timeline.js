@@ -122,33 +122,54 @@ slider.addEventListener(
 );
 
 
-let select = "all";
+let select = ["all"];
 let typeSelect = "all";
 let careerOnly = false;
-
 
 document.querySelectorAll(".trpBtn")
 .forEach(btn => {
 
     btn.addEventListener("click", () => {
 
-        // 選択された組を保存
-        select = btn.dataset.trp;
+        const trp = btn.dataset.trp;
 
+        if(trp === "all"){
 
-        // いったん全ボタンからactiveを外す
-        document
-            .querySelectorAll(".trpBtn")
-            .forEach(b => {
-                b.classList.remove("active");
-            });
+            // 全組を選択
+            select = ["all"];
 
+        }else{
 
-        // 押したボタンだけactive
-        btn.classList.add("active");
+            // 全組が選ばれていたら解除
+            if(select.includes("all")){
+                select = [];
+            }
 
+            // 選択済みなら解除、未選択なら追加
+            if(select.includes(trp)){
+                select = select.filter(t => t !== trp);
+            }else{
+                select.push(trp);
+            }
 
-        // 表示更新
+            // 何も選択されていなければ全組に戻す
+            if(select.length === 0){
+                select = ["all"];
+            }
+
+        }
+
+        // ボタンの見た目を更新
+        document.querySelectorAll(".trpBtn")
+        .forEach(b => {
+
+            b.classList.toggle(
+                "active",
+                select.includes(b.dataset.trp)
+            );
+
+        });
+
         update();
 
     });
@@ -618,16 +639,13 @@ function getCurrentMembers(target){
     // 組フィルター
     // ---------------------------------
 
-    if(select !== "all"){
+    if(!select.includes("all")){
 
         result =
-            result.filter(
-                member =>
-                    getTrpAtDate(
-                        member,
-                        target
-                    )
-                    === select
+            result.filter(member =>
+                select.includes(
+                    getTrpAtDate(member, target)
+                )
             );
 
     }
@@ -911,13 +929,9 @@ function renderMatrix(groups, target){
 
     container.innerHTML="";
 
-    const trps = [
-        "flower",
-        "moon",
-        "snow",
-        "star",
-        "cosmos"
-    ];
+    const trps = select.includes("all")
+    ? ["flower", "moon", "snow", "star", "cosmos"]
+    : select;
 
 
     for(const gen of Object.keys(groups)){
@@ -1033,7 +1047,7 @@ function update(){
 
 
 
-    if(select === "all"){
+    if(select.length > 1 || select.includes("all")){
 
 
         const groups =
